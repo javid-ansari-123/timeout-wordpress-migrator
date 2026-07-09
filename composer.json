@@ -1,0 +1,7 @@
+{
+    "name": "javidansari/timeout-wordpress-migrator",
+    "type": "wordpress-plugin",
+    "require": {
+        "php": "^8.2"
+    }
+}
