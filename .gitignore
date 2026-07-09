@@ -1,0 +1,6 @@
+/vendor/
+/logs/
+/reports/
+.idea/
+.vscode/
+.DS_Store
